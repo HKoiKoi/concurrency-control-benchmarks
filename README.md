@@ -7,7 +7,7 @@
 안정적으로 방어하는지 연구합니다.
 
 > [!NOTE]
-> 석사 논문 시점의 코드와 실험 데이터는 [`thesis-final`](https://github.com/HKoiKoi/concurrency-control-benchmarks/tree/thesis-final) 태그에서 볼 수 있습니다. `main`은 논문 이후 개선 중인 버전입니다.
+> 석사 논문 시점의 코드와 실험 데이터는 [`thesis-final`](https://github.com/HKoiKoi/concurrency-control-benchmarks/tree/thesis-final) 태그에서 볼 수 있습니다. `main`은 이후 README를 보완한 버전입니다.
 
 ## 한눈에 보기
 
@@ -320,18 +320,3 @@ for f in plot_*.py; do python "$f"; done
 - p95는 실측값이 아닌 추정값입니다.
 - `analysis_latency.py`의 Z값이 `1.63385`로, 분석 문서의 `1.64485`와 다릅니다. 표의 p95는 `1.64485` 기준보다 약 8~13ms(1% 미만) 낮으며, 락 간 순위는 같습니다.
 - 논문 Table 4-2의 p95 중 5개 값(Pub/Sub 800·1000, ZooKeeper 500·800·1000)은 `1.64485`로 계산된 값입니다. 그래서 같은 논문의 Figure 4-3, Table 6-2 및 위 표와 다릅니다.
-
-## 향후 계획
-
-- [ ] 갱신 유실 재현 테스트 작성 및 수정
-- [ ] 리셋 API의 키 삭제 범위 수정
-- [ ] 락 대기 시간을 통일하고, 성공과 거절을 분리해 재측정
-- [ ] p95 실측 도입
-- [ ] GitHub Actions CI 구성
-
-논문에서 제시한 후속 연구는 다음과 같습니다.
-
-- [ ] CPU, 메모리, 커넥션 풀, 네트워크 지연을 함께 보는 전환 기준
-- [ ] 머신러닝·강화학습을 이용한 임계점 자동 조정
-- [ ] 분산 세마포어 등 전환 대상 전략 확대
-- [ ] 더 큰 트래픽과 클러스터 환경에서 검증
